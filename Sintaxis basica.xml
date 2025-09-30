@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<root>
+    <Etiqueta-de-apertura-y-cierre>
+    <!-- <nombre> → Etiqueta de apertura -->
+    <!-- </nombre> → Etiqueta de cierre -->
+    <!-- Juan → Contenido del elemento -->
+    <!-- Todo junto (<nombre>Juan</nombre>) forma un elemento -->
+        <nombre>Juan</nombre>
+        
+    </Etiqueta-de-apertura-y-cierre>
+
+    <Elementos-vacíos>
+        <!-- Si yb elemento no tiene contenido, puede escribirse como -->
+        <linea/>
+        <!-- Equivale a -->
+        <linea></linea>
+    </Elementos-vacíos>
+
+    <Elementos-con-atributos>
+        <!-- Elemento completo -->
+     <persona edad="25">Ana</persona>
+     <!-- Desglose:
+     Elemento: persona
+     Atributo: edad="25"
+     Contenido: Ana-->
+    </Elementos-con-atributos>
+
+    <Estructura-Jerarquica-anidacion>
+        <!--XML es jerárquico, es decir, los elementos pueden contener otros elementos:-->
+     <persona>
+       <nombre>Pedro</nombre>
+       <edad>30</edad>
+     </persona>
+      <!-- Aquí persona es un elemento padre, mientras que nombre y edad son hijos. -->
+    </Estructura-Jerarquica-anidacion>
+</root>

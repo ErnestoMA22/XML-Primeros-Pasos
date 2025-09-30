@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Elemento raíz -->
+<agenda>
+    
+    <!-- Primer contacto -->
+    <contacto id="1"> <!-- Elemento "contacto" con atributo id="1" -->
+        <nombre>Laura</nombre>      <!-- Elemento hijo con contenido -->
+        <telefono>555-1234</telefono> <!-- Elemento hijo con contenido -->
+    </contacto>
+
+    <!-- Segundo contacto -->
+    <contacto id="2"> <!-- Elemento "contacto" con atributo id="2" -->
+        <nombre>Carlos</nombre>      <!-- Elemento hijo con contenido -->
+        <telefono>555-5678</telefono> <!-- Elemento hijo con contenido -->
+    </contacto>
+
+</agenda>
